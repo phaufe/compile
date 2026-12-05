@@ -813,7 +813,7 @@ let cards = [
         protocol: "Flexible",
         value: 0,
         top: "",
-        middle: "Return of shift 1 card.",
+        middle: "Return or shift 1 card.",
         bottom: "",
         keywords: {
             return: true,
@@ -824,7 +824,7 @@ let cards = [
         protocol: "Flexible",
         value: 1,
         top: "",
-        middle: "Flip of shift 1 of your cards.",
+        middle: "Flip or shift 1 of your cards.",
         bottom: "",
         keywords: {
             flip: true,
@@ -847,7 +847,7 @@ let cards = [
         protocol: "Flexible",
         value: 3,
         top: "",
-        middle: "Shift 1 of your opponent´s cards of swap 2 of your protocols.",
+        middle: "Shift 1 of your opponent´s cards or swap 2 of your protocols.",
         bottom: "",
         keywords: {
             shift: true,
@@ -976,7 +976,7 @@ let cards = [
     {
         protocol: "Gluttony",
         value: 3,
-        top: "<div><span class='emphasis'>End:</span> If this card is covered by a face-up card, delete that card..</div>",
+        top: "<div><span class='emphasis'>End:</span> If this card is covered by a face-up card, delete that card.</div>",
         middle: "Draw 2 cards.",
         bottom: "",
         keywords: {
@@ -1626,7 +1626,7 @@ let cards = [
         protocol: "Lust",
         value: 4,
         top: "",
-        middle: "Reveal your hand. You opponent loses control.",
+        middle: "Reveal your hand. Your opponent loses control.",
         bottom: "<div><span class='emphasis'>After your opponent gains control:</span> Draw 1 card.</div>",
         keywords: {
             reveal: true,
@@ -1911,7 +1911,7 @@ let cards = [
         protocol: "Overwhelm",
         value: 1,
         top: "",
-        middle: "Play the top card of yur deck face-down in each line where you have a higher total value than your opponent.",
+        middle: "Play the top card of your deck face-down in each line where you have a higher total value than your opponent.",
         bottom: "",
         keywords: {
             play: true,
@@ -1921,7 +1921,7 @@ let cards = [
     {
         protocol: "Overwhelm",
         value: 2,
-        top: "<div><span class='emphasis'>End:</span>Play the top card of your deck face-down in each line. Flip this card.</div>",
+        top: "<div><span class='emphasis'>End:</span> Play the top card of your deck face-down in each line. Flip this card.</div>",
         middle: "Your opponent plays the top card of their deck face-down in each line.",
         bottom: "",
         keywords: {
