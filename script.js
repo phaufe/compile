@@ -1251,9 +1251,64 @@ let cards = [
     },
     {
         protocol: "Inert",
+        value: 0,
+        top: "All other cards in this line have no top commands.",
+        middle: "Flip 1 covered or uncovered face-up card in a different line.",
+        bottom: "",
+        keywords: {
+            flip: true,
+            covered: true,
+            uncovered: true,
+            faceup: true,
+        }
+    },
+    {
+        protocol: "Inert",
+        value: 1,
+        top: "",
+        middle: "Your opponent discards 2 cards.",
+        bottom: "All other cards in this line have no bottom command.",
+        keywords: {
+            discard: true,
+        }
+    },
+    {
+        protocol: "Inert",
+        value: 2,
+        top: "",
+        middle: "Flip all face-up cards in a line that have the highest value in that line.",
+        bottom: "",
+        keywords: {
+            flip: true,
+            faceup: true,
+        }
+    },
+    {
+        protocol: "Inert",
+        value: 3,
+        top: "",
+        middle: "Play 1 card face-down in each other line. Your opponent plays 1 card face-down in this line.",
+        bottom: "",
+        keywords: {
+            play: true,
+            facedown: true,
+        }
+    },
+    {
+        protocol: "Inert",
+        value: 4,
+        top: "",
+        middle: "Discard your deck. Your opponent discards their deck.",
+        bottom: "",
+        keywords: {
+            discard: true,
+        }
+    },
+    {
+        protocol: "Inert",
         value: 5,
         top: "",
-        middle: "You discard 1 card.",
+        middle: "Discard 1 card.",
         bottom: "",
         keywords: {
             discard: true,
