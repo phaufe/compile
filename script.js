@@ -2,50 +2,58 @@ let cards = [
     {
         protocol: "Ambush",
         value: 0,
-        top: "Your total value in this line is increased by 1 for each face-down card in this line.",
-        middle: "",
+        top: "",
+        middle: "Draw 3 cards. Flip 1 of your face-down cards.",
         bottom: "",
         keywords: {
+            draw: true,
+            flip: true,
             facedown: true,
         }
     },
     {
         protocol: "Ambush",
-        value: 0,
-        top: "Your total value in this line is increased by 1 for each face-down card in this line.",
-        middle: "",
+        value: 1,
+        top: "",
+        middle: "Flip all of your other cards with a value of 0 and 1. Draw 1 card for each card flipped.",
         bottom: "",
         keywords: {
-            facedown: true,
+            flip: true,
+            draw: true,
         }
     },
     {
         protocol: "Ambush",
-        value: 0,
-        top: "Your total value in this line is increased by 1 for each face-down card in this line.",
-        middle: "",
+        value: 2,
+        top: "",
+        middle: "Shift your lowest value covered card.",
         bottom: "",
         keywords: {
-            facedown: true,
+            shift: true,
+            covered: true,
         }
     },
     {
         protocol: "Ambush",
-        value: 5,
-        top: "Your total value in this line is increased by 1 for each face-down card in this line.",
-        middle: "",
+        value: 3,
+        top: "",
+        middle: "Flip your opponent´s highest value face-up covered card.",
         bottom: "",
         keywords: {
-            facedown: true,
+            flip: true,
+            faceup: true,
+            covered: true,
         }
     },
     {
         protocol: "Ambush",
-        value: 5,
-        top: "Your total value in this line is increased by 1 for each face-down card in this line.",
-        middle: "",
+        value: 4,
+        top: "",
+        middle: "Draw 1 card if you have an uncovered face-down card.",
         bottom: "",
         keywords: {
+            draw: true,
+            uncovered: true,
             facedown: true,
         }
     },      
@@ -53,7 +61,7 @@ let cards = [
         protocol: "Ambush",
         value: 5,
         top: "",
-        middle: "You discard 1 card.",
+        middle: "Discard 1 card.",
         bottom: "",
         keywords: {
             discard: true,
