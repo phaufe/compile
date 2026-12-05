@@ -28,6 +28,9 @@
     justify-self: center;
     margin: .75rem;
   }
+  .card--ambush {
+    background: #7998C1;
+  }
   .card--apathy {
     background: #948B82;
   }
@@ -55,20 +58,38 @@
   .card--diversity {
     background: #41B668;
   }  
+  .card--envy {
+    background: #6592BE;
+  }
   .card--fear {
     background: #DC8228;
   }
   .card--fire {
     background: #D22B2B;
   }
+  .card--flexible {
+    background: #6E68A4;
+  }
+  .card--fulcrum {
+    background: #8AB0C4;
+  }
+  .card--gluttony {
+    background: #796554;
+  }
   .card--gravity {
     background: #702963;
+  }
+  .card--greed {
+    background: #95BEB1;
   }
   .card--hate {
     background: #874245;
   }
   .card--ice {
     background: #A059A5;
+  }
+  .card--inert {
+    background: #373D43;
   }  
   .card--life {
     background: #088F8F;
@@ -81,21 +102,42 @@
   }
   .card--luck {
     background: #5CC5E1;
+  }
+  .card--lust {
+    background: #AE2C29;
   }  
   .card--metal {
     background: #808080;
   }
   .card--mirror {
     background: #E92D5F;
-  }  
+  }
+  .card--momentum {
+    background: #C57C2F;
+  }
+  .card--nova {
+    background: #E4B124;
+  }
+  .card--overwhelm {
+    background: #C8C6D3;
+  }
   .card--peace {
     background: #BBB540;
   }
   .card--plague {
     background: #097969;
   }
+  .card--pride {
+    background: #D3C953;
+  }
   .card--psychic {
     background: #800080;
+  }
+  .card--rigid {
+    background: #D4D200;
+  }
+  .card--sloth {
+    background: #54554E;
   }
   .card--smoke {
     background: #06AD9B;
@@ -117,6 +159,9 @@
   }
   .card--water {
     background: #0047AB;
+  }
+  .card--wrath {
+    background: #51AAE8;
   }
   .card__top {
     display: flex;
