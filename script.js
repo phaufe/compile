@@ -69,6 +69,16 @@ let cards = [
     },
     {
         protocol: "Apathy",
+        value: 0,
+        top: "Your total value in this line is increased by 1 for each face-down card in this line.",
+        middle: "",
+        bottom: "",
+        keywords: {
+            facedown: true,
+        },
+    },
+    {
+        protocol: "Apathy",
         value: 1,
         top: "",
         middle: "Flip all other face-up cards in this line.",
