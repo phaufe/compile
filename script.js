@@ -678,7 +678,7 @@ let cards = [
         protocol: "Envy",
         value: 5,
         top: "",
-        middle: "You discard 1 card.",
+        middle: "Discard 1 card.",
         bottom: "",
         keywords: {
             discard: true,
@@ -859,7 +859,7 @@ let cards = [
         protocol: "Flexible",
         value: 5,
         top: "",
-        middle: "You discard 1 card.",
+        middle: "Discard 1 card.",
         bottom: "",
         keywords: {
             discard: true,
@@ -990,7 +990,7 @@ let cards = [
         protocol: "Gluttony",
         value: 5,
         top: "",
-        middle: "You discard 1 card.",
+        middle: "Discard 1 card.",
         bottom: "",
         keywords: {
             discard: true,
@@ -2352,7 +2352,7 @@ let cards = [
         protocol: "Sloth",
         value: 5,
         top: "",
-        middle: "You discard 1 card.",
+        middle: "Discard 1 card.",
         bottom: "",
         keywords: {
             discard: true,
